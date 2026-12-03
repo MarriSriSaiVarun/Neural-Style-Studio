@@ -1,0 +1,58 @@
+{
+  "total_classes": 27,
+  "total_images": 81444,
+  "corrupted_images": 0,
+  "class_distribution": {
+    "Impressionism": 13060,
+    "Realism": 10733,
+    "Romanticism": 7019,
+    "Expressionism": 6736,
+    "Post_Impressionism": 6450,
+    "Symbolism": 4528,
+    "Art_Nouveau_Modern": 4334,
+    "Baroque": 4240,
+    "Abstract_Expressionism": 2782,
+    "Northern_Renaissance": 2552,
+    "Naive_Art_Primitivism": 2405,
+    "Cubism": 2235,
+    "Rococo": 2089,
+    "Color_Field_Painting": 1615,
+    "Pop_Art": 1483,
+    "Early_Renaissance": 1391,
+    "High_Renaissance": 1343,
+    "Minimalism": 1337,
+    "Mannerism_Late_Renaissance": 1279,
+    "Ukiyo_e": 1167,
+    "Fauvism": 934,
+    "Pointillism": 513,
+    "Contemporary_Realism": 481,
+    "New_Realism": 314,
+    "Synthetic_Cubism": 216,
+    "Analytical_Cubism": 110,
+    "Action_painting": 98
+  },
+  "statistics": {
+    "mean_per_class": 3016.4444444444443,
+    "max_images": 13060,
+    "min_images": 98,
+    "imbalance_ratio": 133.26530612244898,
+    "recommend_weighted_sampler": true
+  },
+  "image_dimensions": {
+    "min_width": 1381,
+    "max_width": 3300,
+    "avg_width": 1657.6349206349207,
+    "min_height": 1381,
+    "max_height": 5590,
+    "avg_height": 1660.8201058201057,
+    "checked": 189,
+    "problematic": 0
+  },
+  "recommended_settings": {
+    "batch_size": 32,
+    "image_size": 224,
+    "min_images_per_class": 50,
+    "use_weighted_sampler": true,
+    "train_test_split": 0.85
+  }
+}

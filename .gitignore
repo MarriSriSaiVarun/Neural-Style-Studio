@@ -1,0 +1,63 @@
+# Python cache/artifacts
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Logs and temporary files
+*.log
+*.tmp
+tmp/
+temp/
+
+# Local uploads/outputs
+backend/uploads/content/*
+backend/uploads/custom_styles/*
+backend/outputs/*
+
+# Keep important tracked placeholders
+!backend/uploads/content/.gitkeep
+!backend/uploads/custom_styles/.gitkeep
+!backend/outputs/.gitkeep
+
+# ⚠️ LARGE FILES - DO NOT TRACK
+# Audio files (DeepSpeech)
+*.wav
+*.mp3
+*.flac
+*.aac
+
+# Dataset images (use LFS or download separately)
+dataset/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.webp
+EXCEPT: Allow models and docs
+
+# Model weights - allow trained EfficientNet only
+
+
+# Node modules
+node_modules/
+package-lock.json
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+*.mp4

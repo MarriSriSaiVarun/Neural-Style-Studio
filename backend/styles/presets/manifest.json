@@ -1,0 +1,104 @@
+{
+  "presets": [
+    {
+      "id": "starry_night",
+      "name": "Starry Night",
+      "artist": "Vincent van Gogh",
+      "description": "Post-impressionist swirling night sky with bold brushstrokes",
+      "filename": "starry_night.jpg",
+      "default_style_weight": 1000000,
+      "default_tv_weight": 0.001,
+      "tags": ["post-impressionist", "landscape", "bold"]
+    },
+    {
+      "id": "guernica",
+      "name": "Guernica",
+      "artist": "Pablo Picasso",
+      "description": "Cubist anti-war masterpiece with fragmented forms",
+      "filename": "guernica.jpg",
+      "default_style_weight": 500000,
+      "default_tv_weight": 0.0005,
+      "tags": ["cubist", "abstract", "monochrome"]
+    },
+    {
+      "id": "water_lilies",
+      "name": "Water Lilies",
+      "artist": "Claude Monet",
+      "description": "Impressionist garden scene with soft flowing colors",
+      "filename": "water_lilies.jpg",
+      "default_style_weight": 800000,
+      "default_tv_weight": 0.001,
+      "tags": ["impressionist", "nature", "soft"]
+    },
+    {
+      "id": "ghibli",
+      "name": "Studio Ghibli",
+      "artist": "Studio Ghibli",
+      "description": "Anime-style illustration with warm colors and soft edges",
+      "filename": "ghibli.jpg",
+      "default_style_weight": 1000000,
+      "default_tv_weight": 0.002,
+      "tags": ["anime", "illustration", "warm"]
+    },
+    {
+      "id": "ukiyo_e",
+      "name": "The Great Wave",
+      "artist": "Katsushika Hokusai",
+      "description": "Traditional Japanese woodblock print with bold outlines",
+      "filename": "ukiyo_e.jpg",
+      "default_style_weight": 1200000,
+      "default_tv_weight": 0.001,
+      "tags": ["japanese", "woodblock", "traditional"]
+    },
+    {
+      "id": "pop_art",
+      "name": "Pop Art",
+      "artist": "Andy Warhol Style",
+      "description": "Bold high-contrast pop art with saturated colors",
+      "filename": "pop_art.jpg",
+      "default_style_weight": 1500000,
+      "default_tv_weight": 0.0005,
+      "tags": ["pop-art", "bold", "colorful"]
+    },
+    {
+      "id": "watercolor",
+      "name": "Watercolor",
+      "artist": "Watercolor Style",
+      "description": "Soft translucent watercolor painting with visible paper texture",
+      "filename": "watercolor.jpg",
+      "default_style_weight": 600000,
+      "default_tv_weight": 0.002,
+      "tags": ["watercolor", "soft", "translucent"]
+    },
+    {
+      "id": "kandinsky",
+      "name": "Composition VIII",
+      "artist": "Wassily Kandinsky",
+      "description": "Abstract geometric composition with dynamic shapes and colors",
+      "filename": "kandinsky.jpg",
+      "default_style_weight": 1000000,
+      "default_tv_weight": 0.001,
+      "tags": ["abstract", "geometric", "colorful"]
+    },
+    {
+      "id": "da_vinci",
+      "name": "Mona Lisa",
+      "artist": "Leonardo da Vinci",
+      "description": "Renaissance sfumato technique with subtle tonal transitions",
+      "filename": "da_vinci.jpg",
+      "default_style_weight": 400000,
+      "default_tv_weight": 0.0015,
+      "tags": ["renaissance", "sfumato", "classical"]
+    },
+    {
+      "id": "the_scream",
+      "name": "The Scream",
+      "artist": "Edvard Munch",
+      "description": "Expressionist style with wavy distortions and vivid colors",
+      "filename": "the_scream.jpg",
+      "default_style_weight": 1200000,
+      "default_tv_weight": 0.0008,
+      "tags": ["expressionist", "distorted", "vivid"]
+    }
+  ]
+}
